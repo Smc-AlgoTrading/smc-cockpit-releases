@@ -2,6 +2,10 @@
 
 Official compiled binary releases for **SMC Trading Cockpit (v40.243)** by [SMC Algo Trading](https://smcalgotrading.com/cockpit/) — an all-in-one manual execution, risk engine, 25-symbol radar, 17-view trading journal, Coach V2, and 4-timeframe Strategy Lab replay workstation inside MetaTrader 5.
 
+## Preview
+![SMC Trading Cockpit — Main Interface](https://smcalgotrading.com/assets/img/hero-screen-cockpit.webp)
+![SMC Trading Cockpit — Strategy Lab 4-TF Replay](https://smcalgotrading.com/assets/img/trading-lab-4.webp)
+
 ## Download Latest Version (`v40.243`)
 - **Full Package (ZIP):** [Download SMC_Cockpit_v40.243.zip](https://github.com/Smc-AlgoTrading/smc-cockpit-releases/releases/latest/download/SMC_Cockpit_v40.243.zip)
 - **Main Expert Advisor:** [SMC_Cockpit.ex5](https://github.com/Smc-AlgoTrading/smc-cockpit-releases/releases/latest/download/SMC_Cockpit.ex5)
